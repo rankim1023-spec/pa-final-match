@@ -1,0 +1,522 @@
+{
+ "n_moves": 36,
+ "n_fail": 8,
+ "desc": {
+  "match_score": {
+   "count": 36.0,
+   "mean": 0.54,
+   "std": 0.16,
+   "min": 0.16,
+   "25%": 0.49,
+   "50%": 0.58,
+   "75%": 0.67,
+   "max": 0.81
+  },
+  "fit_perceived": {
+   "count": 36.0,
+   "mean": 3.24,
+   "std": 0.49,
+   "min": 2.1,
+   "25%": 2.9,
+   "50%": 3.3,
+   "75%": 3.6,
+   "max": 4.0
+  },
+  "pre_perf": {
+   "count": 36.0,
+   "mean": 68.43,
+   "std": 9.96,
+   "min": 45.6,
+   "25%": 63.8,
+   "50%": 68.15,
+   "75%": 74.08,
+   "max": 90.5
+  },
+  "post_perf": {
+   "count": 36.0,
+   "mean": 66.89,
+   "std": 9.66,
+   "min": 33.9,
+   "25%": 63.78,
+   "50%": 69.15,
+   "75%": 74.08,
+   "max": 77.7
+  },
+  "tenure": {
+   "count": 36.0,
+   "mean": 5.4,
+   "std": 4.02,
+   "min": 0.8,
+   "25%": 2.6,
+   "50%": 4.25,
+   "75%": 6.85,
+   "max": 16.4
+  },
+  "retained_1yr": {
+   "count": 36.0,
+   "mean": 0.78,
+   "std": 0.42,
+   "min": 0.0,
+   "25%": 1.0,
+   "50%": 1.0,
+   "75%": 1.0,
+   "max": 1.0
+  }
+ },
+ "corr": {
+  "match_score": {
+   "match_score": 1.0,
+   "fit_perceived": 0.2,
+   "pre_perf": 0.11,
+   "post_perf": -0.0,
+   "retained_1yr": 0.03
+  },
+  "fit_perceived": {
+   "match_score": 0.2,
+   "fit_perceived": 1.0,
+   "pre_perf": 0.04,
+   "post_perf": 0.04,
+   "retained_1yr": 0.57
+  },
+  "pre_perf": {
+   "match_score": 0.11,
+   "fit_perceived": 0.04,
+   "pre_perf": 1.0,
+   "post_perf": 0.68,
+   "retained_1yr": -0.18
+  },
+  "post_perf": {
+   "match_score": -0.0,
+   "fit_perceived": 0.04,
+   "pre_perf": 0.68,
+   "post_perf": 1.0,
+   "retained_1yr": -0.16
+  },
+  "retained_1yr": {
+   "match_score": 0.03,
+   "fit_perceived": 0.57,
+   "pre_perf": -0.18,
+   "post_perf": -0.16,
+   "retained_1yr": 1.0
+  }
+ },
+ "validity_match_truefit": 0.78,
+ "H1_ancova": {
+  "table": [
+   {
+    "term": "const",
+    "b": 14.271,
+    "se": 11.409,
+    "t": 1.251,
+    "p": 0.22,
+    "ci_lo": -8.998,
+    "ci_hi": 37.54
+   },
+   {
+    "term": "high_match",
+    "b": -3.065,
+    "se": 2.381,
+    "t": -1.287,
+    "p": 0.208,
+    "ci_lo": -7.921,
+    "ci_hi": 1.792
+   },
+   {
+    "term": "pre_perf",
+    "b": 0.655,
+    "se": 0.122,
+    "t": 5.363,
+    "p": 0.0,
+    "ci_lo": 0.406,
+    "ci_hi": 0.904
+   },
+   {
+    "term": "tenure",
+    "b": -0.211,
+    "se": 0.306,
+    "t": -0.688,
+    "p": 0.496,
+    "ci_lo": -0.836,
+    "ci_hi": 0.414
+   },
+   {
+    "term": "job_complexity",
+    "b": 2.963,
+    "se": 2.436,
+    "t": 1.216,
+    "p": 0.233,
+    "ci_lo": -2.006,
+    "ci_hi": 7.931
+   }
+  ],
+  "r2": 0.517,
+  "partial_eta2": 0.051,
+  "adj_means": {
+   "저적합": 68.4,
+   "고적합": 65.4
+  },
+  "d_adj": -0.43
+ },
+ "H1_assumptions": {
+  "shapiro_p": 0.883,
+  "levene_p": 0.44,
+  "slopes_homog_p": 0.205,
+  "vif": [
+   1.0,
+   1.02,
+   1.05,
+   1.05
+  ]
+ },
+ "H1_robust_cont": [
+  {
+   "term": "const",
+   "b": 14.338,
+   "se": 12.203,
+   "t": 1.175,
+   "p": 0.249,
+   "ci_lo": -10.549,
+   "ci_hi": 39.226
+  },
+  {
+   "term": "match_score",
+   "b": -4.041,
+   "se": 7.836,
+   "t": -0.516,
+   "p": 0.61,
+   "ci_lo": -20.022,
+   "ci_hi": 11.94
+  },
+  {
+   "term": "pre_perf",
+   "b": 0.66,
+   "se": 0.126,
+   "t": 5.25,
+   "p": 0.0,
+   "ci_lo": 0.403,
+   "ci_hi": 0.916
+  },
+  {
+   "term": "tenure",
+   "b": -0.202,
+   "se": 0.313,
+   "t": -0.644,
+   "p": 0.524,
+   "ci_lo": -0.84,
+   "ci_hi": 0.437
+  },
+  {
+   "term": "job_complexity",
+   "b": 3.033,
+   "se": 2.493,
+   "t": 1.217,
+   "p": 0.233,
+   "ci_lo": -2.052,
+   "ci_hi": 8.119
+  }
+ ],
+ "H1_robust_change": [
+  {
+   "term": "const",
+   "b": -5.037,
+   "se": 10.824,
+   "t": -0.465,
+   "p": 0.645,
+   "ci_lo": -27.084,
+   "ci_hi": 17.01
+  },
+  {
+   "term": "match_score",
+   "b": -6.44,
+   "se": 8.522,
+   "t": -0.756,
+   "p": 0.455,
+   "ci_lo": -23.799,
+   "ci_hi": 10.919
+  },
+  {
+   "term": "tenure",
+   "b": -0.276,
+   "se": 0.342,
+   "t": -0.809,
+   "p": 0.424,
+   "ci_lo": -0.972,
+   "ci_hi": 0.419
+  },
+  {
+   "term": "job_complexity",
+   "b": 2.406,
+   "se": 2.718,
+   "t": 0.885,
+   "p": 0.383,
+   "ci_lo": -3.129,
+   "ci_hi": 7.942
+  }
+ ],
+ "H2_logit": [
+  {
+   "term": "const",
+   "b": 4.222,
+   "se": 3.375,
+   "z": 1.251,
+   "p": 0.211,
+   "OR": 68.177,
+   "OR_lo": 0.091,
+   "OR_hi": 50922.503
+  },
+  {
+   "term": "match_per_0.1",
+   "b": 0.068,
+   "se": 0.279,
+   "z": 0.245,
+   "p": 0.806,
+   "OR": 1.071,
+   "OR_lo": 0.62,
+   "OR_hi": 1.848
+  },
+  {
+   "term": "pre_perf",
+   "b": -0.061,
+   "se": 0.047,
+   "z": -1.292,
+   "p": 0.196,
+   "OR": 0.941,
+   "OR_lo": 0.857,
+   "OR_hi": 1.032
+  },
+  {
+   "term": "tenure",
+   "b": 0.197,
+   "se": 0.162,
+   "z": 1.213,
+   "p": 0.225,
+   "OR": 1.218,
+   "OR_lo": 0.886,
+   "OR_hi": 1.674
+  }
+ ],
+ "H2_epv": 2.7,
+ "H2_loocv_auc": 0.446,
+ "H3_path": {
+  "a": {
+   "term": "match_score",
+   "b": 0.68,
+   "se": 0.507,
+   "t": 1.343,
+   "p": 0.189,
+   "ci_lo": -0.353,
+   "ci_hi": 1.714
+  },
+  "b": {
+   "term": "fit_perceived",
+   "b": -0.282,
+   "se": 2.824,
+   "t": -0.1,
+   "p": 0.921,
+   "ci_lo": -6.049,
+   "ci_hi": 5.485
+  },
+  "c_direct": {
+   "term": "match_score",
+   "b": -3.849,
+   "se": 8.192,
+   "t": -0.47,
+   "p": 0.642,
+   "ci_lo": -20.58,
+   "ci_hi": 12.882
+  },
+  "indirect": -0.19,
+  "ind_ci": [
+   -5.42,
+   5.88
+  ]
+ },
+ "H3_retain_path": [
+  {
+   "term": "const",
+   "b": -3.103,
+   "se": 4.677,
+   "z": -0.663,
+   "p": 0.507,
+   "OR": 0.045,
+   "OR_lo": 0.0,
+   "OR_hi": 429.758
+  },
+  {
+   "term": "fit_perceived",
+   "b": 4.036,
+   "se": 1.466,
+   "z": 2.753,
+   "p": 0.006,
+   "OR": 56.584,
+   "OR_lo": 3.198,
+   "OR_hi": 1001.156
+  },
+  {
+   "term": "match_per_0.1",
+   "b": -0.375,
+   "se": 0.433,
+   "z": -0.866,
+   "p": 0.387,
+   "OR": 0.687,
+   "OR_lo": 0.294,
+   "OR_hi": 1.606
+  },
+  {
+   "term": "pre_perf",
+   "b": -0.085,
+   "se": 0.055,
+   "z": -1.531,
+   "p": 0.126,
+   "OR": 0.919,
+   "OR_lo": 0.824,
+   "OR_hi": 1.024
+  }
+ ],
+ "fairness": [
+  {
+   "job": "브랜드",
+   "attr": "gender",
+   "F": 0.233,
+   "M": 0.178,
+   "AIR": 0.76
+  },
+  {
+   "job": "브랜드",
+   "attr": "tenure_grp",
+   "7년 미만": 0.228,
+   "7년+": 0.111,
+   "AIR": 0.49
+  },
+  {
+   "job": "퍼포먼스",
+   "attr": "gender",
+   "F": 0.297,
+   "M": 0.105,
+   "AIR": 0.35
+  },
+  {
+   "job": "퍼포먼스",
+   "attr": "tenure_grp",
+   "7년 미만": 0.212,
+   "7년+": 0.174,
+   "AIR": 0.82
+  },
+  {
+   "job": "CRM·데이터",
+   "attr": "gender",
+   "F": 0.188,
+   "M": 0.209,
+   "AIR": 0.9
+  },
+  {
+   "job": "CRM·데이터",
+   "attr": "tenure_grp",
+   "7년 미만": 0.218,
+   "7년+": 0.15,
+   "AIR": 0.69
+  },
+  {
+   "job": "콘텐츠",
+   "attr": "gender",
+   "F": 0.273,
+   "M": 0.143,
+   "AIR": 0.52
+  },
+  {
+   "job": "콘텐츠",
+   "attr": "tenure_grp",
+   "7년 미만": 0.231,
+   "7년+": 0.13,
+   "AIR": 0.57
+  },
+  {
+   "job": "AI마케팅",
+   "attr": "gender",
+   "F": 0.227,
+   "M": 0.179,
+   "AIR": 0.79
+  },
+  {
+   "job": "AI마케팅",
+   "attr": "tenure_grp",
+   "7년 미만": 0.208,
+   "7년+": 0.179,
+   "AIR": 0.86
+  }
+ ],
+ "ai_top5": [
+  {
+   "emp_id": "E080",
+   "cur_part": "콘텐츠",
+   "tenure": 2.9,
+   "match_score": 0.928,
+   "skill_fit": -0.5,
+   "ai_affinity": 4.2
+  },
+  {
+   "emp_id": "E096",
+   "cur_part": "콘텐츠",
+   "tenure": 8.9,
+   "match_score": 0.912,
+   "skill_fit": -0.6,
+   "ai_affinity": 4.0
+  },
+  {
+   "emp_id": "E078",
+   "cur_part": "콘텐츠",
+   "tenure": 1.3,
+   "match_score": 0.91,
+   "skill_fit": -0.9,
+   "ai_affinity": 2.6
+  },
+  {
+   "emp_id": "E072",
+   "cur_part": "CRM·데이터",
+   "tenure": 1.5,
+   "match_score": 0.887,
+   "skill_fit": -0.6,
+   "ai_affinity": 3.5
+  },
+  {
+   "emp_id": "E059",
+   "cur_part": "CRM·데이터",
+   "tenure": 3.2,
+   "match_score": 0.883,
+   "skill_fit": -0.275,
+   "ai_affinity": 4.9
+  }
+ ],
+ "power_alt": {
+  "36": {
+   "h1": 0.057,
+   "mediation": 0.133
+  },
+  "60": {
+   "h1": 0.107,
+   "mediation": 0.263
+  },
+  "100": {
+   "h1": 0.12,
+   "mediation": 0.55
+  },
+  "200": {
+   "h1": 0.19,
+   "mediation": 0.893
+  },
+  "400": {
+   "h1": 0.31,
+   "mediation": 0.993
+  }
+ },
+ "power_null": {
+  "36": {
+   "h1": 0.033,
+   "mediation": 0.0
+  },
+  "200": {
+   "h1": 0.047,
+   "mediation": 0.01
+  }
+ }
+}
